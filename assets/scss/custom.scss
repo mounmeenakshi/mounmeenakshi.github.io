@@ -292,3 +292,9 @@ h2, h3 {
   }
 }
 }
+
+/* Remove the empty band above the menu bar: the theme offsets the page for a
+   fixed navbar, but this site's navbar is not fixed. */
+body {
+  margin-top: 0 !important;
+}
