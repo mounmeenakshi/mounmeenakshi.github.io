@@ -307,3 +307,11 @@ body {
   flex-direction: column;
   justify-content: center;
 }
+
+/* Give every page one even background: drop the theme's alternating
+   section shading (the homepage image is on .home-section-bg and stays). */
+.home-section,
+.home-section:nth-of-type(even),
+.home-section:nth-of-type(odd) {
+  background-color: transparent !important;
+}
