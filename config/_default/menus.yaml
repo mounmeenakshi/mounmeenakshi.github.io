@@ -1,22 +1,20 @@
 # Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
+#   Each link opens a separate page (widget pages in content/about, content/research-overview,
+#   content/publication-list and content/contact). The weight sets the link order.
 
 main:
   - name: Home
     url: '/index.html'
     weight: 10
   - name: About
-    url: '#aboutme'
+    url: '/about.html'
     weight: 20
   - name: Research
-    url: '#research'
+    url: '/research-overview.html'
     weight: 40
   - name: Publications
-    url: '#publications'
+    url: '/publication-list.html'
     weight: 80
   - name: Contact
-    url: '#contact'
+    url: '/contact.html'
     weight: 130
-  
