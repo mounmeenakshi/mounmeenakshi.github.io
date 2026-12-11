@@ -33,4 +33,9 @@ author: admin
 design:
   spacing:
     padding: ["40px", "0", "40px", "0"]
+  background:
+    image: jet_background.jpg
+    image_size: cover
+    image_position: center
+    text_color_light: true
 ---
