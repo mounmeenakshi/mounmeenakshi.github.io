@@ -39,7 +39,7 @@ Hello! Welcome!
 
 <p style="margin-top: 5px;">
 
-I am a Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany, in the [Cosmology and High-Energy Astrophysics section](https://www.aip.de/en/research/cosmology/).
+I am a Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany, in the [Cosmology and High-Energy Astrophysics section](https://www.aip.de/en/research/cosmology/). I perform simulations to understand how AGN feedback shapes and regulates gas properties across different scales, from galaxies to galaxy clusters.
 
 
 Here, you can explore my research work, and a little more about me.
