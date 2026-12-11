@@ -10,3 +10,6 @@
 
 # Kate editor swap files
 *.kate-swp
+
+# Claude Code personal settings
+.claude/settings.local.json
