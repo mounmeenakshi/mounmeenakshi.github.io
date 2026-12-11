@@ -298,3 +298,12 @@ h2, h3 {
 body {
   margin-top: 0 !important;
 }
+
+/* Homepage intro: fill the screen below the menu bar so the background
+   image reaches the bottom of the window. */
+#about {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
