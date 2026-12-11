@@ -36,6 +36,6 @@ design:
   background:
     image: jet_background.jpg
     image_size: cover
-    image_position: center
+    image_position: top
     text_color_light: true
 ---
