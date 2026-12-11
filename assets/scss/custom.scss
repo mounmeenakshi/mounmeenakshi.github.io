@@ -315,3 +315,15 @@ body {
 .home-section:nth-of-type(odd) {
   background-color: transparent !important;
 }
+
+/* Research page: space out the topic rows and their figures. */
+#research .view-compact {
+  margin-bottom: 3rem;
+  align-items: center;
+}
+#research .view-compact .ml-3 {
+  margin-left: 3rem !important;
+}
+#research .projects-container {
+  margin-top: 2rem;
+}
