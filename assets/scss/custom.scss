@@ -375,3 +375,15 @@ body {
     display: block;
   }
 }
+
+/* Homepage intro: name on one line, position below it. */
+.home-intro {
+  text-wrap: balance;
+  text-align: center;
+}
+.home-intro .home-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}

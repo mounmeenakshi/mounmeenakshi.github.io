@@ -28,21 +28,7 @@ highlight_name: true
 ---
 
 
-<div style="display:flex; justify-content:space-between; align-items:flex-end; gap:100px; flex-wrap:wrap;">
-
-  <div style="flex:1; min-width:320px;">
-
-<p style="margin-top: 40px;">
-
-Hello! Welcome!
-
-
-<p style="margin-top: 5px;">
-
-I am Meenakshi. Currently, I am a Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany. 
-
-
-Here, you can explore my research work, and a little more about me.
-</div>
-
+<div class="home-intro">
+  <p class="home-name">Meenakshi M</p>
+  <p>Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany</p>
 </div>

@@ -48,7 +48,6 @@ design:
       - synchrotron_background.jpg
       - jet_background.jpg
       - jet_oiii_background.jpg
-      - jet_vel_disp_background.jpg
     slide_seconds: 5
     text_color_light: true
 ---
