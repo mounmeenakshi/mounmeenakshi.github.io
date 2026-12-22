@@ -364,8 +364,14 @@ body {
   min-height: 600px;
   border: 1px solid #ddd;
 }
+.cv-button {
+  display: none;
+}
 @media (max-width: 767px) {
   .cv-frame {
     display: none;
+  }
+  .cv-button {
+    display: block;
   }
 }
