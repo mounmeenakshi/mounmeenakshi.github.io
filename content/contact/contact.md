@@ -9,6 +9,7 @@ subtitle: ""
 
 <div style="font-size: 0.85rem; line-height: 1.6;">
 
+Feel free to get in touch for scientific discussions, potential collaborations, seminars, or other professional opportunities.
 
 <strong>Email:</strong>
 <a href="mailto:mmeenakshi@aip.de">mmeenakshi@aip.de</a><br>

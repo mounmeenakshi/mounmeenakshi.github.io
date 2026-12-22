@@ -186,7 +186,7 @@
     {{- $style = $style | postCSS -}}
   {{- end -}}
   {{- if hugo.IsProduction -}}
-    {{- $style = $style | fingerprint "md5" -}}
+    {{/* Fixed file name (no fingerprint), so pages cached by browsers still find the CSS after an update. */}}
   {{- end -}}
   {{- if eq (getenv "WC_POST_CSS") "true" -}}
     {{/* PostProcess must be last action in the pipeline */}}
