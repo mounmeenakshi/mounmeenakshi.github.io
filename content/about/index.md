@@ -1,4 +1,4 @@
 ---
-title: About
+title: About me
 type: widget_page
 ---
