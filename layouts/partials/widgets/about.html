@@ -22,6 +22,45 @@
   <a class="background-img" href="#img1"><img id="img1" src="img/footer.png" /></a>
 </div>-->
 
+{{/* Background slideshow: design.background.slides in content/home/about.md */}}
+{{ $bg := dict }}
+{{ with $page.Params.design }}{{ with .background }}{{ $bg = . }}{{ end }}{{ end }}
+{{ with $bg.slides }}
+<div id="about-slides" aria-hidden="true" data-seconds="{{ $bg.slide_seconds | default 10 }}">
+  {{ range $i, $name := . }}
+  {{ $img := resources.Get (printf "media/%s" $name) }}
+  {{ if not $img }}{{ errorf "Couldn't find `%s` in the `assets/media/` folder - please add it." $name }}{{ end }}
+  <div class="home-section-bg bg-image parallax about-slide{{ if eq $i 0 }} is-current{{ end }}" data-image="{{ $img.RelPermalink }}"{{ if eq $i 0 }} style="background-image: url('{{ $img.RelPermalink }}');"{{ end }}></div>
+  {{ end }}
+</div>
+<script>
+  (function () {
+    var box = document.getElementById('about-slides');
+    var slides = box.querySelectorAll('.about-slide');
+    if (slides.length < 2) return;
+    var current = 0;
+
+    function load(slide) {
+      if (!slide.style.backgroundImage) {
+        slide.style.backgroundImage = "url('" + slide.dataset.image + "')";
+      }
+    }
+
+    // Fetch each image one step ahead, so it is ready when its turn comes.
+    window.addEventListener('load', function () { load(slides[1]); });
+
+    setInterval(function () {
+      var next = (current + 1) % slides.length;
+      load(slides[next]);
+      slides[current].classList.remove('is-current');
+      slides[next].classList.add('is-current');
+      current = next;
+      load(slides[(current + 1) % slides.length]);
+    }, box.dataset.seconds * 1000);
+  })();
+</script>
+{{ end }}
+
 <div class="row">
   <div class="col-12 col-lg-4">
     <div id="profile">

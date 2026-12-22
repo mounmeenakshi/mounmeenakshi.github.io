@@ -327,3 +327,18 @@ body {
 #research .projects-container {
   margin-top: 2rem;
 }
+
+/* Homepage background slideshow: slowly fade from one image to the next. */
+#about {
+  background-color: #05060c !important;
+}
+#about > .home-section-bg {
+  background-image: none !important; /* the slides replace the single image */
+}
+.about-slide {
+  opacity: 0;
+  transition: opacity 2.5s ease-in-out;
+}
+.about-slide.is-current {
+  opacity: 1;
+}

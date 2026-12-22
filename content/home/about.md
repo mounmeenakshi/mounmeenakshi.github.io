@@ -37,5 +37,14 @@ design:
     image: jet_streamlines_background.jpg
     image_size: cover
     image_position: center
+    # Images shown one after another behind the intro (files in assets/media/).
+    # The first one should be the same as `image` above.
+    slides:
+      - jet_streamlines_background.jpg
+      - jet_velocity_background.jpg
+      - outflow_background.jpg
+      - synchrotron_background.jpg
+      - jet_background.jpg
+    slide_seconds: 10
     text_color_light: true
 ---
