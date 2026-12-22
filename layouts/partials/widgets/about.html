@@ -39,24 +39,34 @@
     var slides = box.querySelectorAll('.about-slide');
     if (slides.length < 2) return;
     var current = 0;
+    var seconds = Number(box.dataset.seconds);
+    var fade = parseFloat(getComputedStyle(slides[0]).transitionDuration) || 0;
 
-    function load(slide) {
-      if (!slide.style.backgroundImage) {
+    // Fetch a slide's image, then call done() once it can be shown.
+    function load(slide, done) {
+      var img = new Image();
+      img.onload = img.onerror = function () {
         slide.style.backgroundImage = "url('" + slide.dataset.image + "')";
-      }
+        if (done) done();
+      };
+      img.src = slide.dataset.image;
     }
 
-    // Fetch each image one step ahead, so it is ready when its turn comes.
-    window.addEventListener('load', function () { load(slides[1]); });
-
-    setInterval(function () {
+    function showNext() {
       var next = (current + 1) % slides.length;
-      load(slides[next]);
-      slides[current].classList.remove('is-current');
-      slides[next].classList.add('is-current');
-      current = next;
-      load(slides[(current + 1) % slides.length]);
-    }, box.dataset.seconds * 1000);
+      load(slides[next], function () {
+        slides[current].classList.remove('is-current');
+        slides[next].classList.add('is-current');
+        current = next;
+        load(slides[(current + 1) % slides.length]);
+        setTimeout(showNext, seconds * 1000);
+      });
+    }
+
+    // The first image is there from the start, without fading in, so its turn
+    // is shorter by the fade time: every image is then fully visible equally long.
+    load(slides[1]);
+    setTimeout(showNext, Math.max(seconds - fade, 1) * 1000);
   })();
 </script>
 {{ end }}
