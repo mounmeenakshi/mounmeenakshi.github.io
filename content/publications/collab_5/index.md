@@ -16,6 +16,7 @@ authors:
   - Geoffrey Bicknell
 
 date: 2022-10-01
+weight: 20
 publishDate: 2022-10-01
 
 publication_types: ["2"]
@@ -32,6 +33,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2209.02549
-  - name: DOI
-    url: https://doi.org/10.3847/1538-4357/ac8ff8
 ---

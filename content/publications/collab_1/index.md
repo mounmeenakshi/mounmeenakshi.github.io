@@ -11,6 +11,7 @@ authors:
   - Raghav Gogia
 
 date: 2026-08-01
+weight: 20
 publishDate: 2026-08-01
 
 publication_types: ["2"]
@@ -27,6 +28,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2607.03071
-  - name: DOI
-    url: https://doi.org/10.1093/mnras/stag1587
 ---

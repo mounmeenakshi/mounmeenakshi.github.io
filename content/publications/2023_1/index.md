@@ -2,6 +2,7 @@
 title: "A polarization study of jets interacting with turbulent magnetic fields"
 
 date: 2023-12-01
+weight: 10
 
 authors:
   - "Moun Meenakshi"

@@ -26,9 +26,13 @@ content:
     exclude_future: false
     exclude_past: false
 
-  count: 6
+  # 0 shows all papers.
+  count: 0
   offset: 0
-  order: desc
+  # First-author papers have `weight: 10` and co-authored ones `weight: 20` in
+  # content/publications/*/index.md. Each group is listed newest first.
+  sort_by: Weight
+  sort_ascending: true
 
 design:
   view: citation

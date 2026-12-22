@@ -29,6 +29,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2302.13884
-  - name: DOI
-    url: https://doi.org/10.1051/0004-6361/202345964
 ---

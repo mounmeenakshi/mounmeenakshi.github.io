@@ -1,6 +1,7 @@
 ---
 title: "Non-thermal emission in jets and winds: Expected emission and spectral index distributions"
 date: 2026-07-01
+weight: 10
 authors:
   - "M. Meenakshi"
   - "D. Mukherjee"

@@ -27,6 +27,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2607.03071
-  - name: DOI
-    url: https://doi.org/10.1093/mnras/stag1587
 ---

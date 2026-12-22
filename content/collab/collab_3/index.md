@@ -30,7 +30,4 @@ abstract: ""
 
 featured: false
 
-links:
-  - name: DOI
-    url: https://doi.org/10.1051/0004-6361/202245173
 ---

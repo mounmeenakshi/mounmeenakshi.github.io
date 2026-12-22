@@ -12,6 +12,7 @@ authors:
   - R. C. Hickox
 
 date: 2026-05-01
+weight: 20
 publishDate: 2026-05-01
 
 publication_types: ["2"]
@@ -28,6 +29,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2603.24739
-  - name: DOI
-    url: https://doi.org/10.1093/mnras/stag597
 ---

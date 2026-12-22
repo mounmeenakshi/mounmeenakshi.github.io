@@ -2,6 +2,7 @@
 title: "Modelling observable signatures of jet-ISM interaction: thermal emission and gas kinematics"
 
 date: 2022-10-01
+weight: 10
 
 authors:
   - "Moun Meenakshi"

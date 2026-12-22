@@ -11,6 +11,7 @@ authors:
   - Moun Meenakshi
 
 date: 2021-12-01
+weight: 20
 publishDate: 2021-12-01
 
 publication_types: ["2"]
@@ -27,6 +28,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2109.13654
-  - name: DOI
-    url: https://doi.org/10.1093/mnras/stab2822
 ---

@@ -2,6 +2,7 @@
 title: "Identifying heating processes in simulations with an entropy-based scheme: A single jet episode in a galaxy cluster"
 
 date: 2026-03-01
+weight: 10
 
 authors:
   - "Moun Meenakshi"

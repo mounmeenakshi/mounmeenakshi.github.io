@@ -28,6 +28,4 @@ featured: false
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2603.24739
-  - name: DOI
-    url: https://doi.org/10.1093/mnras/stag597
 ---

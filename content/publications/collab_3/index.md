@@ -17,6 +17,7 @@ authors:
   - S. Prunet
 
 date: 2023-08-01
+weight: 20
 publishDate: 2023-08-01
 
 publication_types: ["2"]
@@ -30,7 +31,4 @@ abstract: ""
 
 featured: false
 
-links:
-  - name: DOI
-    url: https://doi.org/10.1051/0004-6361/202245173
 ---

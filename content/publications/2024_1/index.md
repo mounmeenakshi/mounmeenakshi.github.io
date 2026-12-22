@@ -2,6 +2,7 @@
 title: "A comparative study of radio signatures from winds and jets: modelling synchrotron emission and polarization"
 
 date: 2024-09-01
+weight: 10
 
 authors:
   - "Moun Meenakshi"
