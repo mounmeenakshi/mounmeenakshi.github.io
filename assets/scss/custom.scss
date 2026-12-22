@@ -353,27 +353,12 @@ body {
   object-fit: cover;
 }
 
-/* CV page: show the PDF in the page; phones get only the button, because
-   many mobile browsers cannot display a PDF inside a page. */
-.cv-page {
-  text-align: center;
-}
+/* CV page: show the PDF in the page. */
 .cv-frame {
   width: 100%;
   height: 85vh;
   min-height: 600px;
   border: 1px solid #ddd;
-}
-.cv-button {
-  display: none;
-}
-@media (max-width: 767px) {
-  .cv-frame {
-    display: none;
-  }
-  .cv-button {
-    display: block;
-  }
 }
 
 /* Homepage intro: name on one line, position below it. */
