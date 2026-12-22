@@ -48,6 +48,6 @@ design:
       - jet_background.jpg
       - jet_streamlines_background.jpg
       - jet_velocity_background.jpg
-    slide_seconds: 5
+    slide_seconds: 2.5
     text_color_light: true
 ---
