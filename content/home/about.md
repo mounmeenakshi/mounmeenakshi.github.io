@@ -31,6 +31,8 @@ css_style: "padding-top: 20px; padding-bottom: 20px;"
 author: admin
 
 design:
+  # Set to true to show the profile photo next to the intro text.
+  show_photo: false
   spacing:
     padding: ["40px", "0", "40px", "0"]
   background:

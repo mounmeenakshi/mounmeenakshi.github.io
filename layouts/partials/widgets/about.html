@@ -61,7 +61,11 @@
 </script>
 {{ end }}
 
-<div class="row">
+{{ $show_photo := true }}
+{{ with $page.Params.design }}{{ if eq .show_photo false }}{{ $show_photo = false }}{{ end }}{{ end }}
+
+<div class="row{{ if not $show_photo }} justify-content-center{{ end }}">
+  {{ if $show_photo }}
   <div class="col-12 col-lg-4">
     <div id="profile">
       
@@ -116,7 +120,8 @@
   <!-- Add "spacing" column - the col-lg-X values all need to add up to 12 for some reason. -->
   <div class="col-12 col-lg-1">
   </div>
-  <div class="col-12 col-lg-7">
+  {{ end }}
+  <div class="col-12 {{ if $show_photo }}col-lg-7{{ else }}col-lg-8{{ end }}">
   <div class="vertical-center", align="justify">
 
     {{/* Only display widget title in explicit instances of about widget, not in author pages. */}}
