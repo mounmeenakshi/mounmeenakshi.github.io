@@ -342,3 +342,13 @@ body {
 .about-slide.is-current {
   opacity: 1;
 }
+
+/* About me page: photo under the heading. */
+.about-photo {
+  width: 270px;
+  height: 270px;
+  max-width: 100%;
+  margin-top: 1.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}

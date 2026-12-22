@@ -4,7 +4,7 @@ headless: true
 active: true
 weight: 30
 title: About me
-subtitle: ''
+subtitle: '<img class="about-photo" src="/img/profile.jpg" alt="Meenakshi M" width="270" height="270">'
 design:
   columns: '2'
   spacing:
