@@ -47,6 +47,6 @@ design:
       - outflow_background.jpg
       - synchrotron_background.jpg
       - jet_background.jpg
-    slide_seconds: 10
+    slide_seconds: 5
     text_color_light: true
 ---

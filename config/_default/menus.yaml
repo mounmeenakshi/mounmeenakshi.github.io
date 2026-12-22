@@ -15,6 +15,9 @@ main:
   - name: Publications
     url: '/publication-list.html'
     weight: 80
+  - name: CV
+    url: '/cv.html'
+    weight: 100
   - name: Contact
     url: '/contact.html'
     weight: 130
