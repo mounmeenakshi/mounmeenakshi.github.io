@@ -39,7 +39,7 @@ Hello! Welcome!
 
 <p style="margin-top: 5px;">
 
-I am a Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany. 
+I am Meenakshi. Currently, I am a Postdoctoral Researcher at the Leibniz Institute for Astrophysics Potsdam (AIP), Germany. 
 
 
 Here, you can explore my research work, and a little more about me.
