@@ -1,4 +1,12 @@
-{{/* Visitor counter (no cookies). Statistics: https://meenakshi.goatcounter.com */}}
+{{/* Visitor counter (no cookies). Statistics: https://meenakshi.goatcounter.com
+     Counts only the first page of a visit: skipped when the visitor arrives from another page of this site. */}}
 {{ if hugo.IsProduction }}
+<script>
+  (function () {
+    var internal = false;
+    try { internal = new URL(document.referrer).host === location.host; } catch (e) {}
+    window.goatcounter = { no_onload: internal };
+  })();
+</script>
 <script data-goatcounter="https://meenakshi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {{ end }}
